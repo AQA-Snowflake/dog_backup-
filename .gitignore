@@ -1,0 +1,30 @@
+# Виртуальное окружение
+venv/
+env/
+.venv/
+.env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Файлы отчётов и временные данные
+*.json
+*.log
+*.tmp
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Файлы IDE (при использовании PyCharm, VSCode и т.п.)
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Секреты (на случай, если решим использовать .env)
+.env.local
+.env.*.local
